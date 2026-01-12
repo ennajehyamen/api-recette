@@ -20,6 +20,6 @@ app.get("/", (req, res) => {
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
-  console.log("Clé OpenAI chargée ? ", process.env.OPENAI_API_KEY ? "OUI" : "NON");
+  console.log("Clé GROQ_IA chargée ? ", process.env.GROQ_API_KEY ? "OUI" : "NON");
   console.log("Backend lancé sur le port " + PORT);
 });
